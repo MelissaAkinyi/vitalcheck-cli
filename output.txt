@@ -1,0 +1,4 @@
+Results:
+Normal heart rate
+Warning: Low temperature
+Emergency: Dangerously low oxygen level
